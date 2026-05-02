@@ -1,0 +1,182 @@
+.pub-page { min-height: 100vh; background: var(--bg); }
+
+.demo-banner {
+  background: #0f172a;
+  color: rgba(255,255,255,0.85);
+  text-align: center;
+  padding: 10px 20px;
+  font-size: 0.87rem;
+}
+.demo-banner strong { color: white; }
+.demo-banner a { color: #f97316; font-weight: 600; text-decoration: underline; }
+
+.pub-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Hero */
+.pub-hero { padding: 60px 0 40px; border-bottom: 1px solid var(--border); }
+
+.pub-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  color: white;
+  font-family: var(--font-head);
+  font-size: 1.6rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.pub-name {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.pub-tagline {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.pub-meta { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 16px; }
+
+.pub-category {
+  font-size: 0.8rem;
+  background: var(--border-light);
+  color: var(--text-muted);
+  padding: 4px 12px;
+  border-radius: 99px;
+  text-transform: capitalize;
+}
+
+.pub-hours { font-size: 0.85rem; color: var(--text-muted); }
+
+.pub-desc { color: var(--text-muted); max-width: 600px; line-height: 1.7; }
+
+/* Body */
+.pub-body { padding: 48px 24px; display: flex; flex-direction: column; gap: 48px; }
+
+.pub-section-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--brand);
+}
+
+/* Services */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.service-name { font-weight: 700; margin-bottom: 4px; }
+.service-price { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+.service-desc { font-size: 0.85rem; color: var(--text-muted); }
+
+/* Two col layout */
+.pub-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* Contact */
+.contact-items { display: flex; flex-direction: column; gap: 12px; }
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--text);
+  transition: color 0.2s;
+  line-height: 1.5;
+}
+
+a.contact-item:hover { color: var(--biz-color, var(--accent)); }
+
+.contact-icon { font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+
+/* Form */
+.pub-form { display: flex; flex-direction: column; gap: 14px; }
+
+.pub-submit {
+  width: 100%;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+/* Success */
+.success-msg {
+  padding: 32px;
+  border: 2px solid;
+  border-radius: var(--radius);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.success-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: white;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.success-msg h3 { font-size: 1.1rem; font-weight: 700; }
+.success-msg p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 8px; }
+
+/* Footer */
+.pub-footer {
+  text-align: center;
+  padding: 24px;
+  font-size: 0.82rem;
+  color: var(--text-light);
+  border-top: 1px solid var(--border);
+}
+
+/* Loading / not found */
+.pub-loading, .pub-notfound {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+}
+
+.pub-notfound h2 { font-size: 1.6rem; color: var(--brand); }
+.pub-notfound p { font-size: 0.95rem; }
+
+@media (max-width: 700px) {
+  .pub-two-col { grid-template-columns: 1fr; }
+  .pub-hero { padding: 40px 0 30px; }
+  .pub-body { padding: 32px 24px; gap: 32px; }
+}
